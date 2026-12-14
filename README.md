@@ -1,6 +1,6 @@
 # Portfolio Assistant
 
-A Streamlit chat app that answers recruiters' and hiring managers' questions about Pavan Kumar's experience, skills, and projects. Every answer is grounded in a single Markdown knowledge base, and nothing about the candidate is hardcoded in the app.
+A Streamlit chat app that answers visitors' questions about Pavan Kumar's experience, skills, and projects. Every answer is grounded in a single Markdown knowledge base, and nothing about the candidate is hardcoded in the app.
 
 ## Features
 
