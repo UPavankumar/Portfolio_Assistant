@@ -7,7 +7,7 @@
 - **Contact:** +91-8050737339 | pavan.aidev@gmail.com
 - **LinkedIn:** linkedin.com/in/u-pavankumar
 - **GitHub:** github.com/UPavankumar
-- **Portfolio:** portfolio-u-pavan-kumar.web.app
+- **Portfolio:** pavan-kumar.is-a.dev
 - **Relocation:** Fully flexible within India (no assistance required)
 - **Work Preference:** Open to remote, hybrid, or on-site roles
 
@@ -27,7 +27,7 @@ Business Analyst with hands-on experience building enterprise AI applications, A
 ## Work Experience
 
 ### Business Analyst — Envision Beyond, Bengaluru (Oct 2025 – Present)
-- Joined as Business Analyst Trainee (internship, Jun – Oct 2025); double-promoted to Business Analyst, skipping a level, for exceptional performance.
+- Joined as Business Analyst Trainee (internship, Jul – Oct 2025); double-promoted to Business Analyst, skipping a level, for exceptional performance.
 - Built enterprise AI applications that eliminated manual workflows across invoice processing, sales automation, and customer support.
 - Led development of a multi-tenant e-Invoicing automation platform processing 2,000+ financial documents/month (extraction, validation, transformation, regulatory submission).
 - Engineered end-to-end automation integrating Microsoft Graph API, PostgreSQL, and Odoo CRM for email ingestion, lead management, and customer data sync.
